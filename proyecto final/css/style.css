@@ -1,0 +1,57 @@
+.headerr {
+     display: flex;
+    background-color: #091540;
+    justify-content: center;
+     ;
+ 
+}
+
+h1 {
+color:#ABD2FA ;
+
+}
+
+.img {
+display: flex;
+background-image: url("/img/auto_nuevo.png") ;
+height: 700px;
+width: 1881px;
+justify-content: center;
+background-position: center;
+background-size: cover;
+font-size: 30px;
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+}
+.main {
+
+     background-image: url("/img/fondo.png");
+     
+
+}    
+.section {
+     height: 500px;
+     
+display: flex;
+justify-content: space-around;
+
+}
+.img1:hover {
+display: flex;
+transform: scale(1.08);
+transition: 0.8;
+}
+
+.img2:hover {
+display: flex;
+transform: scale(1.08);
+
+}
+.img3:hover {
+display: flex;
+transform: scale(1.08);
+
+}
+.foter {
+height: 100px;
+     background-color : #508991 ;
+}
